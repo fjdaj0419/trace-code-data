@@ -1,0 +1,4 @@
+interface:
+  display_name: "跟着数据读代码"
+  short_description: "用同一份小数据逐行解释代码、注释、参数和变量，追踪从输入到返回的具体变化"
+  default_prompt: "请使用 $trace-code-data，按当前讨论范围串讲代码，逐个解释注释、参数和变量，并用同一份小数据展示每一步到返回结果的变化。"
