@@ -1,3 +1,7 @@
+<p align="left">
+  <img src="assets/icon.svg" alt="trace-code-data icon" width="72" height="72" />
+</p>
+
 # 跟着数据读代码 · trace-code-data
 
 面向编程新手的 Agent Skill：用同一份具体小数据，沿真实代码逐行解释注释、参数和变量，展示从调用、中间变换到返回结果的全过程。

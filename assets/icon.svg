@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="trace-code-data icon">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="55%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="92" cy="92" r="72" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A7F3D0" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#A7F3D0" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <!-- App icon base -->
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#bg)"/>
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="url(#glow)"/>
+  <rect x="5" y="5" width="118" height="118" rx="27" fill="none" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="2"/>
+
+  <!-- Code lines -->
+  <rect x="26" y="30" width="36" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.45"/>
+  <rect x="26" y="46" width="54" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.92"/>
+  <rect x="26" y="62" width="44" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.45"/>
+  <rect x="26" y="78" width="28" height="8" rx="4" fill="#FFFFFF" fill-opacity="0.45"/>
+
+  <!-- Data flow path stepping from input to return -->
+  <path d="M84 50 H94 C98.4 50 102 53.6 102 58 V74 C102 78.4 98.4 82 94 82 H74"
+        fill="none" stroke="#CCFBF1" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Arrowhead -->
+  <path d="M80 74 L71 82 L80 90"
+        fill="none" stroke="#CCFBF1" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Highlighted data nodes (input -> transform -> output) -->
+  <circle cx="80" cy="50" r="8" fill="#FFFFFF"/>
+  <circle cx="80" cy="50" r="3.5" fill="#0D9488"/>
+
+  <!-- Output pill -->
+  <rect x="26" y="94" width="76" height="10" rx="5" fill="#FFFFFF" fill-opacity="0.95"/>
+  <circle cx="34" cy="99" r="3" fill="#0D9488"/>
+  <circle cx="45" cy="99" r="3" fill="#10B981" fill-opacity="0.65"/>
+</svg>
